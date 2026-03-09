@@ -1,0 +1,3 @@
+<hr><h1>Credits</h1><p>DoomWindow was developed with the help of contributors from the community.</p><h2>Project Creator</h2><ul><li><p>Repository owner and original developer</p></li></ul><h2>Contributors</h2><p>Anyone who submits code, documentation improvements, or issue reports is considered a contributor.</p><h2>Acknowledgments</h2><p>Thanks to the open-source community and the developers of the tools and libraries that make projects like DoomWindow possible.</p>
+</body>
+</html>
